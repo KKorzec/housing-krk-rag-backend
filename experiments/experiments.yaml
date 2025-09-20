@@ -1,0 +1,31 @@
+queries_path: experiments/queries_pl.json
+
+log_csv:   experiments/out_multi/cost_log.csv
+log_jsonl: experiments/out_multi/cost_log.jsonl
+
+architectures:
+  - name: rag_llm
+
+parser:
+  model: gpt-4o-mini
+  temperature: 0.2
+
+models:
+  - name: gpt-4o-mini
+    temperatures: [0.2]
+  - name: gpt-4o
+    temperatures: [0.2]
+  - name: gpt-5-mini
+    temperatures: [default]
+  - name: gpt-3.5-turbo
+    temperatures: [0.2]
+
+temperatures: [0.2]
+
+rag:
+  k: 20
+  max_summary_chars: 1200
+
+metrics:
+  k: 10
+  gt_radius_m: 1000

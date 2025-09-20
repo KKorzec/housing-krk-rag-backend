@@ -1,0 +1,6 @@
+arch,model,cost_prompt_usd,cost_completion_usd,cost_total_usd,total_prompt_tokens,total_completion_tokens,effective_count
+mcda_compare,—,0.0594024,0.0,0.0594024,44080,13731,200
+rag_llm,gpt-4o-mini,0.2956662,0.0,0.2956662,173517,79815,200
+rag_llm,gpt-4o,2.45335,0.0,2.45335,174686,78996,200
+rag_llm,gpt-5-mini,0.67631025,0.0,0.67631025,129905,321917,150
+rag_llm,gpt-3.5-turbo,0.089047,0.0,0.089047,89624,29490,100

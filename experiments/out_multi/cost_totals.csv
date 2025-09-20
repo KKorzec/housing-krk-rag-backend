@@ -1,0 +1,3 @@
+arch,model,cost_prompt_usd,cost_completion_usd,cost_total_usd,total_prompt_tokens,total_completion_tokens,effective_count
+mcda_compare,mixed,0.0594024,0.0,0.0594024,44080,13731,200
+rag_llm,mixed,1.592182,0.0,1.592182,217381,185973,250
